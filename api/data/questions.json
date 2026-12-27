@@ -1,0 +1,5312 @@
+[
+  {
+    "id": "g001",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ coffee in the morning.",
+    "options": [
+      {
+        "id": "a",
+        "text": "drink",
+        "translationEs": "bebo/tomo"
+      },
+      {
+        "id": "b",
+        "text": "drinks",
+        "translationEs": "bebe/toma"
+      },
+      {
+        "id": "c",
+        "text": "drinking",
+        "translationEs": "bebiendo"
+      },
+      {
+        "id": "d",
+        "text": "to drink",
+        "translationEs": "beber"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'I' en presente simple usamos la forma base: 'I drink coffee'.",
+    "fullSentenceEn": "I drink coffee in the morning.",
+    "fullSentenceEs": "Tomo café por la mañana."
+  },
+  {
+    "id": "g002",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ to school every day.",
+    "options": [
+      {
+        "id": "a",
+        "text": "go",
+        "translationEs": "ir"
+      },
+      {
+        "id": "b",
+        "text": "goes",
+        "translationEs": "va"
+      },
+      {
+        "id": "c",
+        "text": "going",
+        "translationEs": "yendo"
+      },
+      {
+        "id": "d",
+        "text": "to go",
+        "translationEs": "ir"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEs": "Con 'she/he/it' en presente simple añadimos -s/-es: 'She goes...'.",
+    "fullSentenceEn": "She goes to school every day.",
+    "fullSentenceEs": "Ella va a la escuela todos los días."
+  },
+  {
+    "id": "g003",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "They ___ like spicy food.",
+    "options": [
+      {
+        "id": "a",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "b",
+        "text": "doesn't",
+        "translationEs": "no"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "isn't",
+        "translationEs": "no es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'they' usamos 'do not / don't': 'They don't like...'. 'not does' no es inglés estándar; lo correcto para he/she/it es 'doesn't / does not'.",
+    "fullSentenceEn": "They don't like spicy food.",
+    "fullSentenceEs": "A ellos no les gusta la comida picante."
+  },
+  {
+    "id": "g004",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "He ___ play soccer on Sundays.",
+    "options": [
+      {
+        "id": "a",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "b",
+        "text": "doesn't",
+        "translationEs": "no"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "aren't",
+        "translationEs": "no son/están"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEs": "Con 'he' usamos 'doesn't': 'He doesn't play...'. 'not does' es incorrecto en inglés estándar; se dice 'doesn't' o 'does not'.",
+    "fullSentenceEn": "He doesn't play soccer on Sundays.",
+    "fullSentenceEs": "Él no juega fútbol los domingos."
+  },
+  {
+    "id": "g005",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ you like pizza?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Are",
+        "translationEs": "eres/están"
+      },
+      {
+        "id": "d",
+        "text": "Is",
+        "translationEs": "es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para preguntas en presente simple con 'you' usamos 'Do': 'Do you like pizza?'.",
+    "fullSentenceEn": "Do you like pizza?",
+    "fullSentenceEs": "¿Te gusta la pizza?"
+  },
+  {
+    "id": "g006",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ she speak English?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "Can",
+        "translationEs": "puede"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEs": "Con 'she' en preguntas de presente simple usamos 'Does': 'Does she speak English?'.",
+    "fullSentenceEn": "Does she speak English?",
+    "fullSentenceEs": "¿Ella habla inglés?"
+  },
+  {
+    "id": "g007",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Where ___ you live?",
+    "options": [
+      {
+        "id": "a",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "are",
+        "translationEs": "eres/están"
+      },
+      {
+        "id": "d",
+        "text": "is",
+        "translationEs": "es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'Where do you live?' usa 'do' con 'you' para preguntar en presente simple.",
+    "fullSentenceEn": "Where do you live?",
+    "fullSentenceEs": "¿Dónde vives?"
+  },
+  {
+    "id": "g008",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Where ___ he work?",
+    "options": [
+      {
+        "id": "a",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "are",
+        "translationEs": "es/están"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEs": "Con 'he' la pregunta correcta es 'Where does he work?'.",
+    "fullSentenceEn": "Where does he work?",
+    "fullSentenceEs": "¿Dónde trabaja él?"
+  },
+  {
+    "id": "g009",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ am a student.",
+    "options": [
+      {
+        "id": "a",
+        "text": "I",
+        "translationEs": "yo"
+      },
+      {
+        "id": "b",
+        "text": "You",
+        "translationEs": "tú/usted"
+      },
+      {
+        "id": "c",
+        "text": "He",
+        "translationEs": "él"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "translationEs": "ellos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El pronombre correcto con 'am' es 'I': 'I am a student'.",
+    "fullSentenceEn": "I am a student.",
+    "fullSentenceEs": "Yo soy estudiante."
+  },
+  {
+    "id": "g010",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "This is my brother. ___ is very tall.",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "translationEs": "él"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "translationEs": "ella"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "translationEs": "eso"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "translationEs": "ellos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para un hermano (masculino, singular) usamos 'He'.",
+    "fullSentenceEn": "This is my brother. He is very tall.",
+    "fullSentenceEs": "Este es mi hermano. Él es muy alto."
+  },
+  {
+    "id": "g011",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Maria is my friend. ___ is from Mexico.",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "translationEs": "él"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "translationEs": "ella"
+      },
+      {
+        "id": "c",
+        "text": "We",
+        "translationEs": "nosotros"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "translationEs": "ellos"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEs": "Para Maria (femenino, singular) usamos 'She'.",
+    "fullSentenceEn": "Maria is my friend. She is from Mexico.",
+    "fullSentenceEs": "María es mi amiga. Ella es de México."
+  },
+  {
+    "id": "g012",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "We ___ happy today.",
+    "options": [
+      {
+        "id": "a",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      },
+      {
+        "id": "b",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "c",
+        "text": "are",
+        "translationEs": "somos/estamos"
+      },
+      {
+        "id": "d",
+        "text": "be",
+        "translationEs": "ser/estar"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEs": "Con 'we' se usa 'are': 'We are happy today'.",
+    "fullSentenceEn": "We are happy today.",
+    "fullSentenceEs": "Hoy estamos felices."
+  },
+  {
+    "id": "g013",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "The cat is small. ___ is sleeping.",
+    "options": [
+      {
+        "id": "a",
+        "text": "He",
+        "translationEs": "él"
+      },
+      {
+        "id": "b",
+        "text": "She",
+        "translationEs": "ella"
+      },
+      {
+        "id": "c",
+        "text": "It",
+        "translationEs": "eso/ello"
+      },
+      {
+        "id": "d",
+        "text": "They",
+        "translationEs": "ellos"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEs": "Para un animal u objeto usamos 'It'.",
+    "fullSentenceEn": "The cat is small. It is sleeping.",
+    "fullSentenceEs": "El gato es pequeño. Está durmiendo."
+  },
+  {
+    "id": "g014",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ understand. Can you repeat?",
+    "options": [
+      {
+        "id": "a",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "b",
+        "text": "doesn't",
+        "translationEs": "no (3ra persona)"
+      },
+      {
+        "id": "c",
+        "text": "not",
+        "translationEs": "no"
+      },
+      {
+        "id": "d",
+        "text": "am not",
+        "translationEs": "no soy/estoy"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "La forma negativa correcta es 'I don't understand'.",
+    "fullSentenceEn": "I don't understand. Can you repeat?",
+    "fullSentenceEs": "No entiendo. ¿Puedes repetir?"
+  },
+  {
+    "id": "g015",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "My parents ___ in a big house.",
+    "options": [
+      {
+        "id": "a",
+        "text": "live",
+        "translationEs": "viven"
+      },
+      {
+        "id": "b",
+        "text": "lives",
+        "translationEs": "vive"
+      },
+      {
+        "id": "c",
+        "text": "living",
+        "translationEs": "viviendo"
+      },
+      {
+        "id": "d",
+        "text": "to live",
+        "translationEs": "vivir"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'they' (my parents) usamos la forma base: 'live'.",
+    "fullSentenceEn": "My parents live in a big house.",
+    "fullSentenceEs": "Mis padres viven en una casa grande."
+  },
+  {
+    "id": "g016",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ she read books every night?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "Will",
+        "translationEs": "(futuro)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para hábitos con 'she' usamos 'Does she read...?'. Después de 'does' el verbo va en forma base.",
+    "fullSentenceEn": "Does she read books every night?",
+    "fullSentenceEs": "¿Ella lee libros todas las noches?"
+  },
+  {
+    "id": "g017",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ not like onions.",
+    "options": [
+      {
+        "id": "a",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      },
+      {
+        "id": "d",
+        "text": "will",
+        "translationEs": "(futuro)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Negación en presente simple con 'I': 'I do not / don't like...'.",
+    "fullSentenceEn": "I do not like onions.",
+    "fullSentenceEs": "A mí no me gustan las cebollas."
+  },
+  {
+    "id": "g018",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ they have a car?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Are",
+        "translationEs": "son/están"
+      },
+      {
+        "id": "d",
+        "text": "Have",
+        "translationEs": "tener"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'they' la pregunta es 'Do they have a car?'.",
+    "fullSentenceEn": "Do they have a car?",
+    "fullSentenceEs": "¿Ellos tienen un carro?"
+  },
+  {
+    "id": "g019",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "He ___ breakfast at 7 a.m.",
+    "options": [
+      {
+        "id": "a",
+        "text": "eat",
+        "translationEs": "comer"
+      },
+      {
+        "id": "b",
+        "text": "eats",
+        "translationEs": "come"
+      },
+      {
+        "id": "c",
+        "text": "eating",
+        "translationEs": "comiendo"
+      },
+      {
+        "id": "d",
+        "text": "to eat",
+        "translationEs": "comer"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEs": "Tercera persona singular: 'He eats breakfast...'.",
+    "fullSentenceEn": "He eats breakfast at 7 a.m.",
+    "fullSentenceEs": "Él desayuna a las 7 a. m."
+  },
+  {
+    "id": "g020",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "We ___ from Colombia.",
+    "options": [
+      {
+        "id": "a",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "b",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      },
+      {
+        "id": "c",
+        "text": "are",
+        "translationEs": "somos/estamos"
+      },
+      {
+        "id": "d",
+        "text": "be",
+        "translationEs": "ser/estar"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEs": "'We are from Colombia'.",
+    "fullSentenceEn": "We are from Colombia.",
+    "fullSentenceEs": "Somos de Colombia."
+  },
+  {
+    "id": "g021",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "You ___ very kind.",
+    "options": [
+      {
+        "id": "a",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "b",
+        "text": "are",
+        "translationEs": "eres/estás"
+      },
+      {
+        "id": "c",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      },
+      {
+        "id": "d",
+        "text": "be",
+        "translationEs": "ser/estar"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEs": "Con 'you' usamos 'are'.",
+    "fullSentenceEn": "You are very kind.",
+    "fullSentenceEs": "Eres muy amable."
+  },
+  {
+    "id": "g022",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "It ___ a sunny day.",
+    "options": [
+      {
+        "id": "a",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      },
+      {
+        "id": "b",
+        "text": "are",
+        "translationEs": "son/están"
+      },
+      {
+        "id": "c",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "be",
+        "translationEs": "ser/estar"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEs": "Con 'it' usamos 'is'.",
+    "fullSentenceEn": "It is a sunny day.",
+    "fullSentenceEs": "Es un día soleado."
+  },
+  {
+    "id": "g023",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ is your name?",
+    "options": [
+      {
+        "id": "a",
+        "text": "What",
+        "translationEs": "Qué/Cuál"
+      },
+      {
+        "id": "b",
+        "text": "Where",
+        "translationEs": "Dónde"
+      },
+      {
+        "id": "c",
+        "text": "Who",
+        "translationEs": "Quién"
+      },
+      {
+        "id": "d",
+        "text": "How",
+        "translationEs": "Cómo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para preguntar el nombre: 'What is your name?'.",
+    "fullSentenceEn": "What is your name?",
+    "fullSentenceEs": "¿Cómo te llamas?"
+  },
+  {
+    "id": "g024",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I have two sisters. ___ names are Ana and Luz.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Their",
+        "translationEs": "sus (de ellos)"
+      },
+      {
+        "id": "b",
+        "text": "Our",
+        "translationEs": "nuestro"
+      },
+      {
+        "id": "c",
+        "text": "Your",
+        "translationEs": "tu/su"
+      },
+      {
+        "id": "d",
+        "text": "His",
+        "translationEs": "su (de él)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para 'they' (mis hermanas) el posesivo es 'Their'.",
+    "fullSentenceEn": "I have two sisters. Their names are Ana and Luz.",
+    "fullSentenceEs": "Tengo dos hermanas. Sus nombres son Ana y Luz."
+  },
+  {
+    "id": "g025",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "This is ___ book.",
+    "options": [
+      {
+        "id": "a",
+        "text": "my",
+        "translationEs": "mi"
+      },
+      {
+        "id": "b",
+        "text": "I",
+        "translationEs": "yo"
+      },
+      {
+        "id": "c",
+        "text": "me",
+        "translationEs": "me/mí"
+      },
+      {
+        "id": "d",
+        "text": "mine",
+        "translationEs": "mío (sin sustantivo)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Antes de un sustantivo usamos el adjetivo posesivo 'my': 'my book'.",
+    "fullSentenceEn": "This is my book.",
+    "fullSentenceEs": "Este es mi libro."
+  },
+  {
+    "id": "g026",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ TV every evening.",
+    "options": [
+      {
+        "id": "a",
+        "text": "watch",
+        "translationEs": "ver"
+      },
+      {
+        "id": "b",
+        "text": "watches",
+        "translationEs": "ve"
+      },
+      {
+        "id": "c",
+        "text": "watching",
+        "translationEs": "viendo"
+      },
+      {
+        "id": "d",
+        "text": "to watch",
+        "translationEs": "ver"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEs": "Tercera persona singular: 'She watches TV...'.",
+    "fullSentenceEn": "She watches TV every evening.",
+    "fullSentenceEs": "Ella ve televisión todas las tardes."
+  },
+  {
+    "id": "g027",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Do you ___ English?",
+    "options": [
+      {
+        "id": "a",
+        "text": "speak",
+        "translationEs": "hablar"
+      },
+      {
+        "id": "b",
+        "text": "speaks",
+        "translationEs": "habla"
+      },
+      {
+        "id": "c",
+        "text": "speaking",
+        "translationEs": "hablando"
+      },
+      {
+        "id": "d",
+        "text": "spoke",
+        "translationEs": "habló"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'Do' el verbo va en forma base: 'Do you speak English?'.",
+    "fullSentenceEn": "Do you speak English?",
+    "fullSentenceEs": "¿Hablas inglés?"
+  },
+  {
+    "id": "g028",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "He doesn't ___ meat.",
+    "options": [
+      {
+        "id": "a",
+        "text": "eat",
+        "translationEs": "comer"
+      },
+      {
+        "id": "b",
+        "text": "eats",
+        "translationEs": "come"
+      },
+      {
+        "id": "c",
+        "text": "eating",
+        "translationEs": "comiendo"
+      },
+      {
+        "id": "d",
+        "text": "ate",
+        "translationEs": "comió"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'doesn't' el verbo va en forma base: 'doesn't eat'.",
+    "fullSentenceEn": "He doesn't eat meat.",
+    "fullSentenceEs": "Él no come carne."
+  },
+  {
+    "id": "g029",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ is your teacher?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Who",
+        "translationEs": "Quién"
+      },
+      {
+        "id": "b",
+        "text": "What",
+        "translationEs": "Qué"
+      },
+      {
+        "id": "c",
+        "text": "Where",
+        "translationEs": "Dónde"
+      },
+      {
+        "id": "d",
+        "text": "Which",
+        "translationEs": "Cuál"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para preguntar por una persona: 'Who is your teacher?'.",
+    "fullSentenceEn": "Who is your teacher?",
+    "fullSentenceEs": "¿Quién es tu profesor?"
+  },
+  {
+    "id": "g030",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ they live near here?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Are",
+        "translationEs": "son/están"
+      },
+      {
+        "id": "d",
+        "text": "Is",
+        "translationEs": "es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Pregunta de hábito con 'they': 'Do they live near here?'.",
+    "fullSentenceEn": "Do they live near here?",
+    "fullSentenceEs": "¿Ellos viven cerca de aquí?"
+  },
+  {
+    "id": "g031",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ call you tomorrow.",
+    "options": [
+      {
+        "id": "a",
+        "text": "will",
+        "translationEs": "(futuro) / llamaré"
+      },
+      {
+        "id": "b",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'Will' expresa una decisión o promesa futura: 'I will call you tomorrow'.",
+    "fullSentenceEn": "I will call you tomorrow.",
+    "fullSentenceEs": "Te llamaré mañana."
+  },
+  {
+    "id": "g032",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ be late. The traffic is bad.",
+    "options": [
+      {
+        "id": "a",
+        "text": "will",
+        "translationEs": "(futuro) / estará"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "is",
+        "translationEs": "es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Usamos 'will' para una predicción: 'She will be late'.",
+    "fullSentenceEn": "She will be late. The traffic is bad.",
+    "fullSentenceEs": "Ella llegará tarde. El tráfico está malo."
+  },
+  {
+    "id": "g033",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Will you ___ me?",
+    "options": [
+      {
+        "id": "a",
+        "text": "help",
+        "translationEs": "ayudar"
+      },
+      {
+        "id": "b",
+        "text": "helps",
+        "translationEs": "ayuda"
+      },
+      {
+        "id": "c",
+        "text": "helping",
+        "translationEs": "ayudando"
+      },
+      {
+        "id": "d",
+        "text": "to help",
+        "translationEs": "ayudar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'will' el verbo va en forma base: 'Will you help me?'.",
+    "fullSentenceEn": "Will you help me?",
+    "fullSentenceEs": "¿Me ayudarás?"
+  },
+  {
+    "id": "g034",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ not go to the party.",
+    "options": [
+      {
+        "id": "a",
+        "text": "will",
+        "translationEs": "(futuro)"
+      },
+      {
+        "id": "b",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Negación futura: 'I will not (won't) go...'.",
+    "fullSentenceEn": "I will not go to the party.",
+    "fullSentenceEs": "No iré a la fiesta."
+  },
+  {
+    "id": "g035",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ you come with us?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Will",
+        "translationEs": "(futuro)"
+      },
+      {
+        "id": "b",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "Are",
+        "translationEs": "eres/están"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Pregunta de invitación/plan futuro: 'Will you come with us?'.",
+    "fullSentenceEn": "Will you come with us?",
+    "fullSentenceEs": "¿Vendrás con nosotros?"
+  },
+  {
+    "id": "g036",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Can you ___ at this picture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "look",
+        "translationEs": "mirar"
+      },
+      {
+        "id": "b",
+        "text": "looks",
+        "translationEs": "mira"
+      },
+      {
+        "id": "c",
+        "text": "looking",
+        "translationEs": "mirando"
+      },
+      {
+        "id": "d",
+        "text": "to look",
+        "translationEs": "mirar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'can' usamos la forma base: 'look at this picture'.",
+    "fullSentenceEn": "Can you look at this picture?",
+    "fullSentenceEs": "¿Puedes mirar esta foto?"
+  },
+  {
+    "id": "g037",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Please ___ at the board.",
+    "options": [
+      {
+        "id": "a",
+        "text": "look",
+        "translationEs": "mira"
+      },
+      {
+        "id": "b",
+        "text": "looks",
+        "translationEs": "mira"
+      },
+      {
+        "id": "c",
+        "text": "looking",
+        "translationEs": "mirando"
+      },
+      {
+        "id": "d",
+        "text": "looked",
+        "translationEs": "miró"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Imperativo: 'Please look at the board'.",
+    "fullSentenceEn": "Please look at the board.",
+    "fullSentenceEs": "Por favor, mira el tablero."
+  },
+  {
+    "id": "g038",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She can ___ very fast.",
+    "options": [
+      {
+        "id": "a",
+        "text": "run",
+        "translationEs": "correr"
+      },
+      {
+        "id": "b",
+        "text": "runs",
+        "translationEs": "corre"
+      },
+      {
+        "id": "c",
+        "text": "running",
+        "translationEs": "corriendo"
+      },
+      {
+        "id": "d",
+        "text": "to run",
+        "translationEs": "correr"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'can' el verbo va en forma base: 'run'.",
+    "fullSentenceEn": "She can run very fast.",
+    "fullSentenceEs": "Ella puede correr muy rápido."
+  },
+  {
+    "id": "g039",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "We ___ go to the beach next Saturday.",
+    "options": [
+      {
+        "id": "a",
+        "text": "will",
+        "translationEs": "(futuro) / iremos"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "did",
+        "translationEs": "(pasado)"
+      },
+      {
+        "id": "d",
+        "text": "are not",
+        "translationEs": "no somos/estamos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para un plan futuro se puede usar 'will go': 'We will go...'.",
+    "fullSentenceEn": "We will go to the beach next Saturday.",
+    "fullSentenceEs": "Iremos a la playa el próximo sábado."
+  },
+  {
+    "id": "g040",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "He ___ want any sugar.",
+    "options": [
+      {
+        "id": "a",
+        "text": "doesn't",
+        "translationEs": "no (3ra persona)"
+      },
+      {
+        "id": "b",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "isn't",
+        "translationEs": "no es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'He doesn't want...' es correcto. 'not does' no es inglés estándar; se usa 'doesn't / does not'.",
+    "fullSentenceEn": "He doesn't want any sugar.",
+    "fullSentenceEs": "Él no quiere azúcar."
+  },
+  {
+    "id": "g041",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "It ___ rain today. Take an umbrella.",
+    "options": [
+      {
+        "id": "a",
+        "text": "will",
+        "translationEs": "(futuro) / lloverá"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "has",
+        "translationEs": "tiene"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Predicción: 'It will rain today'.",
+    "fullSentenceEn": "It will rain today. Take an umbrella.",
+    "fullSentenceEs": "Hoy va a llover. Lleva un paraguas."
+  },
+  {
+    "id": "g042",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ is the nearest bank?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Where",
+        "translationEs": "Dónde"
+      },
+      {
+        "id": "b",
+        "text": "Who",
+        "translationEs": "Quién"
+      },
+      {
+        "id": "c",
+        "text": "What",
+        "translationEs": "Qué"
+      },
+      {
+        "id": "d",
+        "text": "When",
+        "translationEs": "Cuándo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para preguntar por un lugar: 'Where is the nearest bank?'.",
+    "fullSentenceEn": "Where is the nearest bank?",
+    "fullSentenceEs": "¿Dónde está el banco más cercano?"
+  },
+  {
+    "id": "g043",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I usually ___ up at 6:00.",
+    "options": [
+      {
+        "id": "a",
+        "text": "wake",
+        "translationEs": "despertar"
+      },
+      {
+        "id": "b",
+        "text": "wakes",
+        "translationEs": "despierta"
+      },
+      {
+        "id": "c",
+        "text": "waking",
+        "translationEs": "despertando"
+      },
+      {
+        "id": "d",
+        "text": "woke",
+        "translationEs": "despertó"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'I' en presente simple: 'I wake up...'.",
+    "fullSentenceEn": "I usually wake up at 6:00.",
+    "fullSentenceEs": "Normalmente me despierto a las 6:00."
+  },
+  {
+    "id": "g044",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "My brother ___ video games.",
+    "options": [
+      {
+        "id": "a",
+        "text": "likes",
+        "translationEs": "le gusta/gusta"
+      },
+      {
+        "id": "b",
+        "text": "like",
+        "translationEs": "gustar"
+      },
+      {
+        "id": "c",
+        "text": "liking",
+        "translationEs": "gustando"
+      },
+      {
+        "id": "d",
+        "text": "to like",
+        "translationEs": "gustar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Tercera persona singular: 'My brother likes...'.",
+    "fullSentenceEn": "My brother likes video games.",
+    "fullSentenceEs": "A mi hermano le gustan los videojuegos."
+  },
+  {
+    "id": "g045",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ do you go to work? By bus.",
+    "options": [
+      {
+        "id": "a",
+        "text": "How",
+        "translationEs": "Cómo"
+      },
+      {
+        "id": "b",
+        "text": "Where",
+        "translationEs": "Dónde"
+      },
+      {
+        "id": "c",
+        "text": "When",
+        "translationEs": "Cuándo"
+      },
+      {
+        "id": "d",
+        "text": "Who",
+        "translationEs": "Quién"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para preguntar por el modo/transporte: 'How do you go to work?'.",
+    "fullSentenceEn": "How do you go to work? By bus.",
+    "fullSentenceEs": "¿Cómo vas al trabajo? En autobús."
+  },
+  {
+    "id": "g046",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "The children ___ in the park every day.",
+    "options": [
+      {
+        "id": "a",
+        "text": "play",
+        "translationEs": "juegan"
+      },
+      {
+        "id": "b",
+        "text": "plays",
+        "translationEs": "juega"
+      },
+      {
+        "id": "c",
+        "text": "playing",
+        "translationEs": "jugando"
+      },
+      {
+        "id": "d",
+        "text": "to play",
+        "translationEs": "jugar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Hábito con 'they': 'The children play in the park'.",
+    "fullSentenceEn": "The children play in the park every day.",
+    "fullSentenceEs": "Los niños juegan en el parque todos los días."
+  },
+  {
+    "id": "g047",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ speak French, but she speaks Spanish.",
+    "options": [
+      {
+        "id": "a",
+        "text": "doesn't",
+        "translationEs": "no (3ra persona)"
+      },
+      {
+        "id": "b",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "isn't",
+        "translationEs": "no es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Negación con 'she': 'She doesn't speak French'. 'not does' es incorrecto; usa 'doesn't'.",
+    "fullSentenceEn": "She doesn't speak French, but she speaks Spanish.",
+    "fullSentenceEs": "Ella no habla francés, pero habla español."
+  },
+  {
+    "id": "g048",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I will ___ you later.",
+    "options": [
+      {
+        "id": "a",
+        "text": "see",
+        "translationEs": "ver"
+      },
+      {
+        "id": "b",
+        "text": "sees",
+        "translationEs": "ve"
+      },
+      {
+        "id": "c",
+        "text": "saw",
+        "translationEs": "vio"
+      },
+      {
+        "id": "d",
+        "text": "seeing",
+        "translationEs": "viendo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'will' va la forma base: 'see'.",
+    "fullSentenceEn": "I will see you later.",
+    "fullSentenceEs": "Te veré luego."
+  },
+  {
+    "id": "g049",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ she like coffee? No, she prefers tea.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "Will",
+        "translationEs": "(futuro)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Pregunta en presente simple con 'she': 'Does she like coffee?'.",
+    "fullSentenceEn": "Does she like coffee? No, she prefers tea.",
+    "fullSentenceEs": "¿A ella le gusta el café? No, ella prefiere el té."
+  },
+  {
+    "id": "g050",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "There ___ a book on the table.",
+    "options": [
+      {
+        "id": "a",
+        "text": "is",
+        "translationEs": "hay (singular)"
+      },
+      {
+        "id": "b",
+        "text": "are",
+        "translationEs": "hay (plural)"
+      },
+      {
+        "id": "c",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      },
+      {
+        "id": "d",
+        "text": "be",
+        "translationEs": "ser/estar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Singular: 'There is a book...'.",
+    "fullSentenceEn": "There is a book on the table.",
+    "fullSentenceEs": "Hay un libro sobre la mesa."
+  },
+  {
+    "id": "g051",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "There ___ two chairs in the room.",
+    "options": [
+      {
+        "id": "a",
+        "text": "are",
+        "translationEs": "hay (plural)"
+      },
+      {
+        "id": "b",
+        "text": "is",
+        "translationEs": "hay (singular)"
+      },
+      {
+        "id": "c",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      },
+      {
+        "id": "d",
+        "text": "be",
+        "translationEs": "ser/estar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Plural: 'There are two chairs...'.",
+    "fullSentenceEn": "There are two chairs in the room.",
+    "fullSentenceEs": "Hay dos sillas en la habitación."
+  },
+  {
+    "id": "g052",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ a new phone.",
+    "options": [
+      {
+        "id": "a",
+        "text": "have",
+        "translationEs": "tengo"
+      },
+      {
+        "id": "b",
+        "text": "has",
+        "translationEs": "tiene"
+      },
+      {
+        "id": "c",
+        "text": "having",
+        "translationEs": "teniendo"
+      },
+      {
+        "id": "d",
+        "text": "to have",
+        "translationEs": "tener"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'I': 'I have a new phone'.",
+    "fullSentenceEn": "I have a new phone.",
+    "fullSentenceEs": "Tengo un teléfono nuevo."
+  },
+  {
+    "id": "g053",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ a dog.",
+    "options": [
+      {
+        "id": "a",
+        "text": "has",
+        "translationEs": "tiene"
+      },
+      {
+        "id": "b",
+        "text": "have",
+        "translationEs": "tener"
+      },
+      {
+        "id": "c",
+        "text": "haves",
+        "translationEs": "(incorrecto)"
+      },
+      {
+        "id": "d",
+        "text": "having",
+        "translationEs": "teniendo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'she': 'She has a dog'.",
+    "fullSentenceEn": "She has a dog.",
+    "fullSentenceEs": "Ella tiene un perro."
+  },
+  {
+    "id": "g054",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "We don't ___ time today.",
+    "options": [
+      {
+        "id": "a",
+        "text": "have",
+        "translationEs": "tener"
+      },
+      {
+        "id": "b",
+        "text": "has",
+        "translationEs": "tiene"
+      },
+      {
+        "id": "c",
+        "text": "had",
+        "translationEs": "tuvo"
+      },
+      {
+        "id": "d",
+        "text": "having",
+        "translationEs": "teniendo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'don't' va forma base: 'don't have'.",
+    "fullSentenceEn": "We don't have time today.",
+    "fullSentenceEs": "No tenemos tiempo hoy."
+  },
+  {
+    "id": "g055",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ is that man? He is my uncle.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Who",
+        "translationEs": "Quién"
+      },
+      {
+        "id": "b",
+        "text": "Where",
+        "translationEs": "Dónde"
+      },
+      {
+        "id": "c",
+        "text": "How",
+        "translationEs": "Cómo"
+      },
+      {
+        "id": "d",
+        "text": "What",
+        "translationEs": "Qué"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Pregunta por identidad de persona: 'Who is that man?'.",
+    "fullSentenceEn": "Who is that man? He is my uncle.",
+    "fullSentenceEs": "¿Quién es ese hombre? Es mi tío."
+  },
+  {
+    "id": "g056",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ my homework in the afternoon.",
+    "options": [
+      {
+        "id": "a",
+        "text": "do",
+        "translationEs": "hago"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "hace"
+      },
+      {
+        "id": "c",
+        "text": "doing",
+        "translationEs": "haciendo"
+      },
+      {
+        "id": "d",
+        "text": "did",
+        "translationEs": "hizo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'I' en presente simple: 'I do my homework...'.",
+    "fullSentenceEn": "I do my homework in the afternoon.",
+    "fullSentenceEs": "Hago mi tarea en la tarde."
+  },
+  {
+    "id": "g057",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "He ___ his homework every day.",
+    "options": [
+      {
+        "id": "a",
+        "text": "does",
+        "translationEs": "hace"
+      },
+      {
+        "id": "b",
+        "text": "do",
+        "translationEs": "hacer"
+      },
+      {
+        "id": "c",
+        "text": "doing",
+        "translationEs": "haciendo"
+      },
+      {
+        "id": "d",
+        "text": "don't",
+        "translationEs": "no"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'he': 'He does his homework...'.",
+    "fullSentenceEn": "He does his homework every day.",
+    "fullSentenceEs": "Él hace su tarea todos los días."
+  },
+  {
+    "id": "g058",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "When ___ the store open?",
+    "options": [
+      {
+        "id": "a",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "are",
+        "translationEs": "son/están"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'The store' es tercera persona singular: 'When does the store open?'.",
+    "fullSentenceEn": "When does the store open?",
+    "fullSentenceEs": "¿A qué hora abre la tienda?"
+  },
+  {
+    "id": "g059",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "They will ___ a new car next year.",
+    "options": [
+      {
+        "id": "a",
+        "text": "buy",
+        "translationEs": "comprar"
+      },
+      {
+        "id": "b",
+        "text": "buys",
+        "translationEs": "compra"
+      },
+      {
+        "id": "c",
+        "text": "bought",
+        "translationEs": "compró"
+      },
+      {
+        "id": "d",
+        "text": "buying",
+        "translationEs": "comprando"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'will' va forma base: 'will buy'.",
+    "fullSentenceEn": "They will buy a new car next year.",
+    "fullSentenceEs": "Ellos comprarán un carro nuevo el próximo año."
+  },
+  {
+    "id": "g060",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ know the answer.",
+    "options": [
+      {
+        "id": "a",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "b",
+        "text": "doesn't",
+        "translationEs": "no (3ra persona)"
+      },
+      {
+        "id": "c",
+        "text": "am not",
+        "translationEs": "no soy/estoy"
+      },
+      {
+        "id": "d",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'I don't know...' es correcto. 'not does' no es inglés estándar.",
+    "fullSentenceEn": "I don't know the answer.",
+    "fullSentenceEs": "No sé la respuesta."
+  },
+  {
+    "id": "g061",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ you like to try this on?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Are",
+        "translationEs": "eres/están"
+      },
+      {
+        "id": "d",
+        "text": "Not does",
+        "translationEs": "(forma incorrecta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Pregunta con 'you': 'Do you like to try this on?'. 'Not does' no es inglés estándar.",
+    "fullSentenceEn": "Do you like to try this on?",
+    "fullSentenceEs": "¿Quieres probártelo?"
+  },
+  {
+    "id": "g062",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "The store ___ at 9 a.m.",
+    "options": [
+      {
+        "id": "a",
+        "text": "opens",
+        "translationEs": "abre"
+      },
+      {
+        "id": "b",
+        "text": "open",
+        "translationEs": "abrir"
+      },
+      {
+        "id": "c",
+        "text": "opening",
+        "translationEs": "abriendo"
+      },
+      {
+        "id": "d",
+        "text": "to open",
+        "translationEs": "abrir"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Tercera persona singular: 'The store opens at 9 a.m.'.",
+    "fullSentenceEn": "The store opens at 9 a.m.",
+    "fullSentenceEs": "La tienda abre a las 9 a. m."
+  },
+  {
+    "id": "g063",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ to the mall on Saturdays.",
+    "options": [
+      {
+        "id": "a",
+        "text": "goes",
+        "translationEs": "va"
+      },
+      {
+        "id": "b",
+        "text": "go",
+        "translationEs": "ir"
+      },
+      {
+        "id": "c",
+        "text": "going",
+        "translationEs": "yendo"
+      },
+      {
+        "id": "d",
+        "text": "will goes",
+        "translationEs": "(incorrecto)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'She goes to the mall...' (presente simple, 3ra persona).",
+    "fullSentenceEn": "She goes to the mall on Saturdays.",
+    "fullSentenceEs": "Ella va al centro comercial los sábados."
+  },
+  {
+    "id": "g064",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ my keys. I can't find them.",
+    "options": [
+      {
+        "id": "a",
+        "text": "don't have",
+        "translationEs": "no tengo"
+      },
+      {
+        "id": "b",
+        "text": "doesn't have",
+        "translationEs": "no tiene"
+      },
+      {
+        "id": "c",
+        "text": "not does have",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "am not have",
+        "translationEs": "(incorrecto)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'I' usamos 'don't have'. 'not does' no es inglés estándar.",
+    "fullSentenceEn": "I don't have my keys. I can't find them.",
+    "fullSentenceEs": "No tengo mis llaves. No las puedo encontrar."
+  },
+  {
+    "id": "g065",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ he need a bag?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "Has",
+        "translationEs": "tiene"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Pregunta con 'he': 'Does he need a bag?'.",
+    "fullSentenceEn": "Does he need a bag?",
+    "fullSentenceEs": "¿Él necesita una bolsa?"
+  },
+  {
+    "id": "g066",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "They ___ paying with cash.",
+    "options": [
+      {
+        "id": "a",
+        "text": "are",
+        "translationEs": "están"
+      },
+      {
+        "id": "b",
+        "text": "is",
+        "translationEs": "está"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Presente continuo con 'they': 'They are paying...'.",
+    "fullSentenceEn": "They are paying with cash.",
+    "fullSentenceEs": "Ellos están pagando en efectivo."
+  },
+  {
+    "id": "g067",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ looking for a dress.",
+    "options": [
+      {
+        "id": "a",
+        "text": "is",
+        "translationEs": "está"
+      },
+      {
+        "id": "b",
+        "text": "are",
+        "translationEs": "están"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Presente continuo con 'she': 'She is looking...'.",
+    "fullSentenceEn": "She is looking for a dress.",
+    "fullSentenceEs": "Ella está buscando un vestido."
+  },
+  {
+    "id": "g068",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I am ___ for the blue shirt.",
+    "options": [
+      {
+        "id": "a",
+        "text": "looking",
+        "translationEs": "buscando"
+      },
+      {
+        "id": "b",
+        "text": "look",
+        "translationEs": "mirar"
+      },
+      {
+        "id": "c",
+        "text": "looks",
+        "translationEs": "mira"
+      },
+      {
+        "id": "d",
+        "text": "looked",
+        "translationEs": "miró"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'Am + -ing': 'I am looking for...'.",
+    "fullSentenceEn": "I am looking for the blue shirt.",
+    "fullSentenceEs": "Estoy buscando la camisa azul."
+  },
+  {
+    "id": "g069",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "We ___ going to buy it.",
+    "options": [
+      {
+        "id": "a",
+        "text": "are",
+        "translationEs": "estamos"
+      },
+      {
+        "id": "b",
+        "text": "is",
+        "translationEs": "está"
+      },
+      {
+        "id": "c",
+        "text": "am",
+        "translationEs": "estoy"
+      },
+      {
+        "id": "d",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'We are going to buy it'.",
+    "fullSentenceEn": "We are going to buy it.",
+    "fullSentenceEs": "Vamos a comprarlo."
+  },
+  {
+    "id": "g070",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "He ___ not like this color.",
+    "options": [
+      {
+        "id": "a",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Estructura negativa: 'He does not like...'. 'not does' no es inglés estándar.",
+    "fullSentenceEn": "He does not like this color.",
+    "fullSentenceEs": "A él no le gusta este color."
+  },
+  {
+    "id": "g071",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ is the price?",
+    "options": [
+      {
+        "id": "a",
+        "text": "What",
+        "translationEs": "Cuál/Qué"
+      },
+      {
+        "id": "b",
+        "text": "Who",
+        "translationEs": "Quién"
+      },
+      {
+        "id": "c",
+        "text": "Where",
+        "translationEs": "Dónde"
+      },
+      {
+        "id": "d",
+        "text": "Why",
+        "translationEs": "Por qué"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para preguntar por precio: 'What is the price?'.",
+    "fullSentenceEn": "What is the price?",
+    "fullSentenceEs": "¿Cuál es el precio?"
+  },
+  {
+    "id": "g072",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "How much ___ this shirt?",
+    "options": [
+      {
+        "id": "a",
+        "text": "is",
+        "translationEs": "es/cuesta"
+      },
+      {
+        "id": "b",
+        "text": "are",
+        "translationEs": "son"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Singular: 'How much is this shirt?'.",
+    "fullSentenceEn": "How much is this shirt?",
+    "fullSentenceEs": "¿Cuánto cuesta esta camisa?"
+  },
+  {
+    "id": "g073",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "How much ___ these shoes?",
+    "options": [
+      {
+        "id": "a",
+        "text": "are",
+        "translationEs": "son/cuestan"
+      },
+      {
+        "id": "b",
+        "text": "is",
+        "translationEs": "es"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Plural: 'How much are these shoes?'.",
+    "fullSentenceEn": "How much are these shoes?",
+    "fullSentenceEs": "¿Cuánto cuestan estos zapatos?"
+  },
+  {
+    "id": "g074",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I would like ___ a sweater.",
+    "options": [
+      {
+        "id": "a",
+        "text": "to buy",
+        "translationEs": "comprar"
+      },
+      {
+        "id": "b",
+        "text": "buy",
+        "translationEs": "comprar (base)"
+      },
+      {
+        "id": "c",
+        "text": "buying",
+        "translationEs": "comprando"
+      },
+      {
+        "id": "d",
+        "text": "buys",
+        "translationEs": "compra"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'Would like to + verbo': 'I would like to buy...'.",
+    "fullSentenceEn": "I would like to buy a sweater.",
+    "fullSentenceEs": "Me gustaría comprar un suéter."
+  },
+  {
+    "id": "g075",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Can I ___ with a credit card?",
+    "options": [
+      {
+        "id": "a",
+        "text": "pay",
+        "translationEs": "pagar"
+      },
+      {
+        "id": "b",
+        "text": "pays",
+        "translationEs": "paga"
+      },
+      {
+        "id": "c",
+        "text": "paying",
+        "translationEs": "pagando"
+      },
+      {
+        "id": "d",
+        "text": "to pay",
+        "translationEs": "pagar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'can' va forma base: 'Can I pay...'.",
+    "fullSentenceEn": "Can I pay with a credit card?",
+    "fullSentenceEs": "¿Puedo pagar con tarjeta de crédito?"
+  },
+  {
+    "id": "g076",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ a size small.",
+    "options": [
+      {
+        "id": "a",
+        "text": "needs",
+        "translationEs": "necesita"
+      },
+      {
+        "id": "b",
+        "text": "need",
+        "translationEs": "necesitar"
+      },
+      {
+        "id": "c",
+        "text": "needing",
+        "translationEs": "necesitando"
+      },
+      {
+        "id": "d",
+        "text": "to need",
+        "translationEs": "necesitar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Tercera persona singular: 'She needs...'.",
+    "fullSentenceEn": "She needs a size small.",
+    "fullSentenceEs": "Ella necesita una talla pequeña."
+  },
+  {
+    "id": "g077",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "They ___ the receipt.",
+    "options": [
+      {
+        "id": "a",
+        "text": "want",
+        "translationEs": "quieren"
+      },
+      {
+        "id": "b",
+        "text": "wants",
+        "translationEs": "quiere"
+      },
+      {
+        "id": "c",
+        "text": "wanting",
+        "translationEs": "queriendo"
+      },
+      {
+        "id": "d",
+        "text": "to want",
+        "translationEs": "querer"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'they': 'They want the receipt'.",
+    "fullSentenceEn": "They want the receipt.",
+    "fullSentenceEs": "Ellos quieren el recibo."
+  },
+  {
+    "id": "g078",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "The shoes ___ too expensive.",
+    "options": [
+      {
+        "id": "a",
+        "text": "are",
+        "translationEs": "son/están"
+      },
+      {
+        "id": "b",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Plural: 'The shoes are too expensive'.",
+    "fullSentenceEn": "The shoes are too expensive.",
+    "fullSentenceEs": "Los zapatos son demasiado caros."
+  },
+  {
+    "id": "g079",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "This jacket ___ on sale.",
+    "options": [
+      {
+        "id": "a",
+        "text": "is",
+        "translationEs": "está"
+      },
+      {
+        "id": "b",
+        "text": "are",
+        "translationEs": "están"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "have",
+        "translationEs": "tener"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Singular: 'This jacket is on sale'.",
+    "fullSentenceEn": "This jacket is on sale.",
+    "fullSentenceEs": "Esta chaqueta está en oferta."
+  },
+  {
+    "id": "g080",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ try it on.",
+    "options": [
+      {
+        "id": "a",
+        "text": "will",
+        "translationEs": "(futuro) / me lo probaré"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "am not",
+        "translationEs": "no soy/estoy"
+      },
+      {
+        "id": "d",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Decisión en el momento: 'I will try it on'. 'not does' no es inglés estándar.",
+    "fullSentenceEn": "I will try it on.",
+    "fullSentenceEs": "Me lo probaré."
+  },
+  {
+    "id": "g081",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Do you have this in ___ size?",
+    "options": [
+      {
+        "id": "a",
+        "text": "a larger",
+        "translationEs": "una más grande"
+      },
+      {
+        "id": "b",
+        "text": "large",
+        "translationEs": "grande"
+      },
+      {
+        "id": "c",
+        "text": "largest",
+        "translationEs": "la más grande"
+      },
+      {
+        "id": "d",
+        "text": "more large",
+        "translationEs": "(incorrecto)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Comparativo: 'a larger size'.",
+    "fullSentenceEn": "Do you have this in a larger size?",
+    "fullSentenceEs": "¿Tienen esto en una talla más grande?"
+  },
+  {
+    "id": "g082",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "This is ___ than that one.",
+    "options": [
+      {
+        "id": "a",
+        "text": "cheaper",
+        "translationEs": "más barato"
+      },
+      {
+        "id": "b",
+        "text": "cheap",
+        "translationEs": "barato"
+      },
+      {
+        "id": "c",
+        "text": "cheapest",
+        "translationEs": "el más barato"
+      },
+      {
+        "id": "d",
+        "text": "more cheap",
+        "translationEs": "(menos común/incorrecto aquí)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Comparativo de 'cheap': 'cheaper'.",
+    "fullSentenceEn": "This is cheaper than that one.",
+    "fullSentenceEs": "Este es más barato que aquel."
+  },
+  {
+    "id": "g083",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She is the ___ customer today.",
+    "options": [
+      {
+        "id": "a",
+        "text": "first",
+        "translationEs": "primer/primera"
+      },
+      {
+        "id": "b",
+        "text": "one",
+        "translationEs": "uno"
+      },
+      {
+        "id": "c",
+        "text": "once",
+        "translationEs": "una vez"
+      },
+      {
+        "id": "d",
+        "text": "secondary",
+        "translationEs": "secundaria"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Ordinal: 'the first customer'.",
+    "fullSentenceEn": "She is the first customer today.",
+    "fullSentenceEs": "Ella es la primera cliente de hoy."
+  },
+  {
+    "id": "g084",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I don't ___ this color.",
+    "options": [
+      {
+        "id": "a",
+        "text": "like",
+        "translationEs": "gustar"
+      },
+      {
+        "id": "b",
+        "text": "likes",
+        "translationEs": "gusta"
+      },
+      {
+        "id": "c",
+        "text": "liking",
+        "translationEs": "gustando"
+      },
+      {
+        "id": "d",
+        "text": "liked",
+        "translationEs": "gustó"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'don't' va forma base: 'don't like'.",
+    "fullSentenceEn": "I don't like this color.",
+    "fullSentenceEs": "No me gusta este color."
+  },
+  {
+    "id": "g085",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ you have a bigger one?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Are",
+        "translationEs": "eres/están"
+      },
+      {
+        "id": "d",
+        "text": "Is",
+        "translationEs": "es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'Do you have a bigger one?'.",
+    "fullSentenceEn": "Do you have a bigger one?",
+    "fullSentenceEs": "¿Tienen uno más grande?"
+  },
+  {
+    "id": "g086",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "He ___ not work here.",
+    "options": [
+      {
+        "id": "a",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'He does not work here'. 'not does' no es inglés estándar; se usa 'does not/doesn't'.",
+    "fullSentenceEn": "He does not work here.",
+    "fullSentenceEs": "Él no trabaja aquí."
+  },
+  {
+    "id": "g087",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Where ___ the fitting rooms?",
+    "options": [
+      {
+        "id": "a",
+        "text": "are",
+        "translationEs": "están"
+      },
+      {
+        "id": "b",
+        "text": "is",
+        "translationEs": "está"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Plural: 'Where are the fitting rooms?'.",
+    "fullSentenceEn": "Where are the fitting rooms?",
+    "fullSentenceEs": "¿Dónde están los probadores?"
+  },
+  {
+    "id": "g088",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "The cashier ___ very friendly.",
+    "options": [
+      {
+        "id": "a",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "b",
+        "text": "are",
+        "translationEs": "son/están"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Singular: 'The cashier is very friendly'.",
+    "fullSentenceEn": "The cashier is very friendly.",
+    "fullSentenceEs": "El cajero es muy amable."
+  },
+  {
+    "id": "g089",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ like to return this, please.",
+    "options": [
+      {
+        "id": "a",
+        "text": "would",
+        "translationEs": "quisiera (condicional)"
+      },
+      {
+        "id": "b",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Cortesía: 'I would like to return this...'.",
+    "fullSentenceEn": "I would like to return this, please.",
+    "fullSentenceEs": "Quisiera devolver esto, por favor."
+  },
+  {
+    "id": "g090",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ come back tomorrow.",
+    "options": [
+      {
+        "id": "a",
+        "text": "will",
+        "translationEs": "(futuro) / volverá"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "has",
+        "translationEs": "tiene"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Futuro: 'She will come back tomorrow'.",
+    "fullSentenceEn": "She will come back tomorrow.",
+    "fullSentenceEs": "Ella volverá mañana."
+  },
+  {
+    "id": "g091",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "We ___ need a receipt for the return.",
+    "options": [
+      {
+        "id": "a",
+        "text": "will",
+        "translationEs": "(futuro) / necesitaremos"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "is",
+        "translationEs": "es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'We will need a receipt...'. 'not does' no es inglés estándar.",
+    "fullSentenceEn": "We will need a receipt for the return.",
+    "fullSentenceEs": "Necesitaremos un recibo para la devolución."
+  },
+  {
+    "id": "g092",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ I help you?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Can",
+        "translationEs": "Puedo/Puede"
+      },
+      {
+        "id": "b",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Am",
+        "translationEs": "Soy/Estoy"
+      },
+      {
+        "id": "d",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Ofrecimiento: 'Can I help you?'.",
+    "fullSentenceEn": "Can I help you?",
+    "fullSentenceEs": "¿Puedo ayudarle?"
+  },
+  {
+    "id": "g093",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "You ___ pay at the counter.",
+    "options": [
+      {
+        "id": "a",
+        "text": "can",
+        "translationEs": "puedes"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "are",
+        "translationEs": "eres/estás"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Permiso/posibilidad: 'You can pay at the counter'.",
+    "fullSentenceEn": "You can pay at the counter.",
+    "fullSentenceEs": "Puedes pagar en el mostrador."
+  },
+  {
+    "id": "g094",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "He ___ looking for a gift.",
+    "options": [
+      {
+        "id": "a",
+        "text": "is",
+        "translationEs": "está"
+      },
+      {
+        "id": "b",
+        "text": "are",
+        "translationEs": "están"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'He is looking for a gift'.",
+    "fullSentenceEn": "He is looking for a gift.",
+    "fullSentenceEs": "Él está buscando un regalo."
+  },
+  {
+    "id": "g095",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "They ___ not accept returns without a receipt.",
+    "options": [
+      {
+        "id": "a",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "are",
+        "translationEs": "son/están"
+      },
+      {
+        "id": "d",
+        "text": "is",
+        "translationEs": "es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'They do not accept...' (do not).",
+    "fullSentenceEn": "They do not accept returns without a receipt.",
+    "fullSentenceEs": "Ellos no aceptan devoluciones sin recibo."
+  },
+  {
+    "id": "g096",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ does this cost?",
+    "options": [
+      {
+        "id": "a",
+        "text": "How much",
+        "translationEs": "Cuánto"
+      },
+      {
+        "id": "b",
+        "text": "How many",
+        "translationEs": "Cuántos"
+      },
+      {
+        "id": "c",
+        "text": "Where",
+        "translationEs": "Dónde"
+      },
+      {
+        "id": "d",
+        "text": "Who",
+        "translationEs": "Quién"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Precio: 'How much does this cost?'.",
+    "fullSentenceEn": "How much does this cost?",
+    "fullSentenceEs": "¿Cuánto cuesta esto?"
+  },
+  {
+    "id": "g097",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ to buy the red one.",
+    "options": [
+      {
+        "id": "a",
+        "text": "want",
+        "translationEs": "quiero"
+      },
+      {
+        "id": "b",
+        "text": "wants",
+        "translationEs": "quiere"
+      },
+      {
+        "id": "c",
+        "text": "wanting",
+        "translationEs": "queriendo"
+      },
+      {
+        "id": "d",
+        "text": "to want",
+        "translationEs": "querer"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'I': 'I want to buy...'.",
+    "fullSentenceEn": "I want to buy the red one.",
+    "fullSentenceEs": "Quiero comprar el rojo."
+  },
+  {
+    "id": "g098",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ the green dress.",
+    "options": [
+      {
+        "id": "a",
+        "text": "prefers",
+        "translationEs": "prefiere"
+      },
+      {
+        "id": "b",
+        "text": "prefer",
+        "translationEs": "preferir"
+      },
+      {
+        "id": "c",
+        "text": "preferring",
+        "translationEs": "prefiriendo"
+      },
+      {
+        "id": "d",
+        "text": "to prefer",
+        "translationEs": "preferir"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Tercera persona: 'She prefers...'.",
+    "fullSentenceEn": "She prefers the green dress.",
+    "fullSentenceEs": "Ella prefiere el vestido verde."
+  },
+  {
+    "id": "g099",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "We ___ need help right now.",
+    "options": [
+      {
+        "id": "a",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "b",
+        "text": "doesn't",
+        "translationEs": "no (3ra persona)"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "isn't",
+        "translationEs": "no es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'we': 'We don't need help'. 'not does' no es inglés estándar.",
+    "fullSentenceEn": "We don't need help right now.",
+    "fullSentenceEs": "No necesitamos ayuda ahora mismo."
+  },
+  {
+    "id": "g100",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "It ___ fit me.",
+    "options": [
+      {
+        "id": "a",
+        "text": "doesn't",
+        "translationEs": "no (3ra persona)"
+      },
+      {
+        "id": "b",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "aren't",
+        "translationEs": "no son/están"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'it': 'It doesn't fit me'. 'not does' no es inglés estándar; se usa 'doesn't'.",
+    "fullSentenceEn": "It doesn't fit me.",
+    "fullSentenceEs": "No me queda bien."
+  },
+  {
+    "id": "g101",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ you see the sale sign?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Are",
+        "translationEs": "eres/están"
+      },
+      {
+        "id": "d",
+        "text": "Is",
+        "translationEs": "es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'Do you see the sale sign?'.",
+    "fullSentenceEn": "Do you see the sale sign?",
+    "fullSentenceEs": "¿Ves el letrero de oferta?"
+  },
+  {
+    "id": "g102",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ have enough money.",
+    "options": [
+      {
+        "id": "a",
+        "text": "doesn't",
+        "translationEs": "no (3ra persona)"
+      },
+      {
+        "id": "b",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "aren't",
+        "translationEs": "no son/están"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'She doesn't have enough money'. 'not does' es incorrecto; en inglés estándar se usa 'doesn't'.",
+    "fullSentenceEn": "She doesn't have enough money.",
+    "fullSentenceEs": "Ella no tiene suficiente dinero."
+  },
+  {
+    "id": "g103",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I will ___ for the cheaper option.",
+    "options": [
+      {
+        "id": "a",
+        "text": "look",
+        "translationEs": "buscar/mirar"
+      },
+      {
+        "id": "b",
+        "text": "looks",
+        "translationEs": "mira"
+      },
+      {
+        "id": "c",
+        "text": "looking",
+        "translationEs": "mirando"
+      },
+      {
+        "id": "d",
+        "text": "looked",
+        "translationEs": "miró"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'will' va forma base: 'look'.",
+    "fullSentenceEn": "I will look for the cheaper option.",
+    "fullSentenceEs": "Buscaré la opción más barata."
+  },
+  {
+    "id": "g104",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ are you looking for?",
+    "options": [
+      {
+        "id": "a",
+        "text": "What",
+        "translationEs": "Qué"
+      },
+      {
+        "id": "b",
+        "text": "Who",
+        "translationEs": "Quién"
+      },
+      {
+        "id": "c",
+        "text": "When",
+        "translationEs": "Cuándo"
+      },
+      {
+        "id": "d",
+        "text": "Why",
+        "translationEs": "Por qué"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'What are you looking for?' = ¿Qué estás buscando?",
+    "fullSentenceEn": "What are you looking for?",
+    "fullSentenceEs": "¿Qué estás buscando?"
+  },
+  {
+    "id": "g105",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "The pants ___ too long.",
+    "options": [
+      {
+        "id": "a",
+        "text": "are",
+        "translationEs": "son/están"
+      },
+      {
+        "id": "b",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "c",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'Pants' se trata como plural: 'are too long'.",
+    "fullSentenceEn": "The pants are too long.",
+    "fullSentenceEs": "Los pantalones están demasiado largos."
+  },
+  {
+    "id": "g106",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "This shirt ___ me well.",
+    "options": [
+      {
+        "id": "a",
+        "text": "fits",
+        "translationEs": "me queda bien"
+      },
+      {
+        "id": "b",
+        "text": "fit",
+        "translationEs": "quedar"
+      },
+      {
+        "id": "c",
+        "text": "fitting",
+        "translationEs": "quedando"
+      },
+      {
+        "id": "d",
+        "text": "to fit",
+        "translationEs": "quedar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Tercera persona singular: 'This shirt fits me well'.",
+    "fullSentenceEn": "This shirt fits me well.",
+    "fullSentenceEs": "Esta camisa me queda bien."
+  },
+  {
+    "id": "g107",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Do you ___ this in black?",
+    "options": [
+      {
+        "id": "a",
+        "text": "have",
+        "translationEs": "tener"
+      },
+      {
+        "id": "b",
+        "text": "has",
+        "translationEs": "tiene"
+      },
+      {
+        "id": "c",
+        "text": "having",
+        "translationEs": "teniendo"
+      },
+      {
+        "id": "d",
+        "text": "had",
+        "translationEs": "tuvo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'Do' va forma base: 'Do you have...'.",
+    "fullSentenceEn": "Do you have this in black?",
+    "fullSentenceEs": "¿Tienen esto en negro?"
+  },
+  {
+    "id": "g108",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She will ___ the bill.",
+    "options": [
+      {
+        "id": "a",
+        "text": "pay",
+        "translationEs": "pagar"
+      },
+      {
+        "id": "b",
+        "text": "pays",
+        "translationEs": "paga"
+      },
+      {
+        "id": "c",
+        "text": "paid",
+        "translationEs": "pagó"
+      },
+      {
+        "id": "d",
+        "text": "paying",
+        "translationEs": "pagando"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'will' va forma base: 'pay'.",
+    "fullSentenceEn": "She will pay the bill.",
+    "fullSentenceEs": "Ella pagará la cuenta."
+  },
+  {
+    "id": "g109",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ going to the store now.",
+    "options": [
+      {
+        "id": "a",
+        "text": "am",
+        "translationEs": "estoy"
+      },
+      {
+        "id": "b",
+        "text": "is",
+        "translationEs": "está"
+      },
+      {
+        "id": "c",
+        "text": "are",
+        "translationEs": "están"
+      },
+      {
+        "id": "d",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'I': 'I am going...'.",
+    "fullSentenceEn": "I am going to the store now.",
+    "fullSentenceEs": "Voy a la tienda ahora."
+  },
+  {
+    "id": "g110",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "They ___ want to wait in line.",
+    "options": [
+      {
+        "id": "a",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "b",
+        "text": "doesn't",
+        "translationEs": "no (3ra persona)"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "isn't",
+        "translationEs": "no es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'they': 'They don't want...'. 'not does' es incorrecto; usa 'don't'.",
+    "fullSentenceEn": "They don't want to wait in line.",
+    "fullSentenceEs": "Ellos no quieren hacer fila."
+  },
+  {
+    "id": "g111",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ he pay cash or card?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "Will",
+        "translationEs": "(futuro)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Pregunta presente con 'he': 'Does he pay cash or card?'.",
+    "fullSentenceEn": "Does he pay cash or card?",
+    "fullSentenceEs": "¿Él paga en efectivo o con tarjeta?"
+  },
+  {
+    "id": "g112",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "The dress ___ beautiful.",
+    "options": [
+      {
+        "id": "a",
+        "text": "looks",
+        "translationEs": "se ve"
+      },
+      {
+        "id": "b",
+        "text": "look",
+        "translationEs": "verse"
+      },
+      {
+        "id": "c",
+        "text": "looking",
+        "translationEs": "viendo"
+      },
+      {
+        "id": "d",
+        "text": "to look",
+        "translationEs": "ver"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Tercera persona singular: 'The dress looks beautiful'.",
+    "fullSentenceEn": "The dress looks beautiful.",
+    "fullSentenceEs": "El vestido se ve hermoso."
+  },
+  {
+    "id": "g113",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I can't ___ the price tag.",
+    "options": [
+      {
+        "id": "a",
+        "text": "see",
+        "translationEs": "ver"
+      },
+      {
+        "id": "b",
+        "text": "sees",
+        "translationEs": "ve"
+      },
+      {
+        "id": "c",
+        "text": "seeing",
+        "translationEs": "viendo"
+      },
+      {
+        "id": "d",
+        "text": "saw",
+        "translationEs": "vio"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'can't' va forma base: 'see'.",
+    "fullSentenceEn": "I can't see the price tag.",
+    "fullSentenceEs": "No puedo ver la etiqueta del precio."
+  },
+  {
+    "id": "g114",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "We will ___ at the mall.",
+    "options": [
+      {
+        "id": "a",
+        "text": "meet",
+        "translationEs": "encontrarnos"
+      },
+      {
+        "id": "b",
+        "text": "meets",
+        "translationEs": "se encuentra"
+      },
+      {
+        "id": "c",
+        "text": "met",
+        "translationEs": "se encontró"
+      },
+      {
+        "id": "d",
+        "text": "meeting",
+        "translationEs": "encontrándose"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'will': 'meet'.",
+    "fullSentenceEn": "We will meet at the mall.",
+    "fullSentenceEs": "Nos encontraremos en el centro comercial."
+  },
+  {
+    "id": "g115",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ there a discount today?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Is",
+        "translationEs": "Hay/Es (singular)"
+      },
+      {
+        "id": "b",
+        "text": "Are",
+        "translationEs": "Hay/Son (plural)"
+      },
+      {
+        "id": "c",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Singular: 'Is there a discount today?'.",
+    "fullSentenceEn": "Is there a discount today?",
+    "fullSentenceEs": "¿Hay un descuento hoy?"
+  },
+  {
+    "id": "g116",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ there any bags?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Are",
+        "translationEs": "Hay (plural)"
+      },
+      {
+        "id": "b",
+        "text": "Is",
+        "translationEs": "Hay (singular)"
+      },
+      {
+        "id": "c",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Plural: 'Are there any bags?'.",
+    "fullSentenceEn": "Are there any bags?",
+    "fullSentenceEs": "¿Hay bolsas?"
+  },
+  {
+    "id": "g117",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Please ___ me the receipt.",
+    "options": [
+      {
+        "id": "a",
+        "text": "give",
+        "translationEs": "dar/dame"
+      },
+      {
+        "id": "b",
+        "text": "gives",
+        "translationEs": "da"
+      },
+      {
+        "id": "c",
+        "text": "giving",
+        "translationEs": "dando"
+      },
+      {
+        "id": "d",
+        "text": "gave",
+        "translationEs": "dio"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Imperativo: 'Please give me the receipt'.",
+    "fullSentenceEn": "Please give me the receipt.",
+    "fullSentenceEs": "Por favor, dame el recibo."
+  },
+  {
+    "id": "g118",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ to return the shoes.",
+    "options": [
+      {
+        "id": "a",
+        "text": "wants",
+        "translationEs": "quiere"
+      },
+      {
+        "id": "b",
+        "text": "want",
+        "translationEs": "querer"
+      },
+      {
+        "id": "c",
+        "text": "wanting",
+        "translationEs": "queriendo"
+      },
+      {
+        "id": "d",
+        "text": "to want",
+        "translationEs": "querer"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Tercera persona: 'She wants to return...'.",
+    "fullSentenceEn": "She wants to return the shoes.",
+    "fullSentenceEs": "Ella quiere devolver los zapatos."
+  },
+  {
+    "id": "g119",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ not sure about the size.",
+    "options": [
+      {
+        "id": "a",
+        "text": "am",
+        "translationEs": "estoy"
+      },
+      {
+        "id": "b",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "will",
+        "translationEs": "(futuro)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'I' + adjetivo: 'I am not sure...'.",
+    "fullSentenceEn": "I am not sure about the size.",
+    "fullSentenceEs": "No estoy seguro de la talla."
+  },
+  {
+    "id": "g120",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "It ___ a good deal.",
+    "options": [
+      {
+        "id": "a",
+        "text": "is",
+        "translationEs": "es"
+      },
+      {
+        "id": "b",
+        "text": "are",
+        "translationEs": "son"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Singular: 'It is a good deal'.",
+    "fullSentenceEn": "It is a good deal.",
+    "fullSentenceEs": "Es una buena oferta."
+  },
+  {
+    "id": "g121",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "My friend ___ not like crowded stores.",
+    "options": [
+      {
+        "id": "a",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'My friend' es 3ra persona singular: 'does not like'. 'not does' no es inglés estándar.",
+    "fullSentenceEn": "My friend does not like crowded stores.",
+    "fullSentenceEs": "A mi amigo no le gustan las tiendas llenas de gente."
+  },
+  {
+    "id": "g122",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ you want a bag?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "b",
+        "text": "Does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Are",
+        "translationEs": "eres/están"
+      },
+      {
+        "id": "d",
+        "text": "Is",
+        "translationEs": "es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'Do you want a bag?'.",
+    "fullSentenceEn": "Do you want a bag?",
+    "fullSentenceEs": "¿Quieres una bolsa?"
+  },
+  {
+    "id": "g123",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ the price on the tag.",
+    "options": [
+      {
+        "id": "a",
+        "text": "checks",
+        "translationEs": "revisa"
+      },
+      {
+        "id": "b",
+        "text": "check",
+        "translationEs": "revisar"
+      },
+      {
+        "id": "c",
+        "text": "checking",
+        "translationEs": "revisando"
+      },
+      {
+        "id": "d",
+        "text": "to check",
+        "translationEs": "revisar"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Tercera persona: 'She checks the price...'.",
+    "fullSentenceEn": "She checks the price on the tag.",
+    "fullSentenceEs": "Ella revisa el precio en la etiqueta."
+  },
+  {
+    "id": "g124",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "We ___ at the cashier now.",
+    "options": [
+      {
+        "id": "a",
+        "text": "are",
+        "translationEs": "estamos"
+      },
+      {
+        "id": "b",
+        "text": "is",
+        "translationEs": "está"
+      },
+      {
+        "id": "c",
+        "text": "am",
+        "translationEs": "estoy"
+      },
+      {
+        "id": "d",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'We are at the cashier now'.",
+    "fullSentenceEn": "We are at the cashier now.",
+    "fullSentenceEs": "Estamos en la caja ahora."
+  },
+  {
+    "id": "g125",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I will ___ this coupon.",
+    "options": [
+      {
+        "id": "a",
+        "text": "use",
+        "translationEs": "usar"
+      },
+      {
+        "id": "b",
+        "text": "uses",
+        "translationEs": "usa"
+      },
+      {
+        "id": "c",
+        "text": "using",
+        "translationEs": "usando"
+      },
+      {
+        "id": "d",
+        "text": "used",
+        "translationEs": "usó"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'will' va forma base: 'use'.",
+    "fullSentenceEn": "I will use this coupon.",
+    "fullSentenceEs": "Usaré este cupón."
+  },
+  {
+    "id": "g126",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ she return this item?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Can",
+        "translationEs": "Puede"
+      },
+      {
+        "id": "b",
+        "text": "Do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "Is",
+        "translationEs": "Es/está"
+      },
+      {
+        "id": "d",
+        "text": "Are",
+        "translationEs": "Son/están"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Pregunta de posibilidad/permiso: 'Can she return this item?'.",
+    "fullSentenceEn": "Can she return this item?",
+    "fullSentenceEs": "¿Puede ella devolver este artículo?"
+  },
+  {
+    "id": "g127",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "The manager ___ not here today.",
+    "options": [
+      {
+        "id": "a",
+        "text": "is",
+        "translationEs": "está"
+      },
+      {
+        "id": "b",
+        "text": "are",
+        "translationEs": "están"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Singular: 'The manager is not here today'.",
+    "fullSentenceEn": "The manager is not here today.",
+    "fullSentenceEs": "El gerente no está aquí hoy."
+  },
+  {
+    "id": "g128",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "You ___ look for a better price online.",
+    "options": [
+      {
+        "id": "a",
+        "text": "can",
+        "translationEs": "puedes"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "is",
+        "translationEs": "es/está"
+      },
+      {
+        "id": "d",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Consejo/posibilidad: 'You can look...'. 'not does' es incorrecto.",
+    "fullSentenceEn": "You can look for a better price online.",
+    "fullSentenceEs": "Puedes buscar un mejor precio en línea."
+  },
+  {
+    "id": "g129",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "They ___ shopping every weekend.",
+    "options": [
+      {
+        "id": "a",
+        "text": "go",
+        "translationEs": "van"
+      },
+      {
+        "id": "b",
+        "text": "goes",
+        "translationEs": "va"
+      },
+      {
+        "id": "c",
+        "text": "going",
+        "translationEs": "yendo"
+      },
+      {
+        "id": "d",
+        "text": "to go",
+        "translationEs": "ir"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'they': 'They go shopping...'.",
+    "fullSentenceEn": "They go shopping every weekend.",
+    "fullSentenceEs": "Ellos van de compras todos los fines de semana."
+  },
+  {
+    "id": "g130",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "He ___ know where the cashier is.",
+    "options": [
+      {
+        "id": "a",
+        "text": "doesn't",
+        "translationEs": "no (3ra persona)"
+      },
+      {
+        "id": "b",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "isn't",
+        "translationEs": "no es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "'He doesn't know...'. 'not does' no es inglés estándar.",
+    "fullSentenceEn": "He doesn't know where the cashier is.",
+    "fullSentenceEs": "Él no sabe dónde está la caja."
+  },
+  {
+    "id": "g131",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "___ is your size? Medium or large?",
+    "options": [
+      {
+        "id": "a",
+        "text": "What",
+        "translationEs": "Cuál/Qué"
+      },
+      {
+        "id": "b",
+        "text": "Where",
+        "translationEs": "Dónde"
+      },
+      {
+        "id": "c",
+        "text": "Who",
+        "translationEs": "Quién"
+      },
+      {
+        "id": "d",
+        "text": "When",
+        "translationEs": "Cuándo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Para preguntar por talla: 'What is your size?'.",
+    "fullSentenceEn": "What is your size? Medium or large?",
+    "fullSentenceEs": "¿Cuál es tu talla? ¿Mediana o grande?"
+  },
+  {
+    "id": "g132",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "I ___ like these pants. They are uncomfortable.",
+    "options": [
+      {
+        "id": "a",
+        "text": "don't",
+        "translationEs": "no"
+      },
+      {
+        "id": "b",
+        "text": "doesn't",
+        "translationEs": "no (3ra persona)"
+      },
+      {
+        "id": "c",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      },
+      {
+        "id": "d",
+        "text": "am",
+        "translationEs": "soy/estoy"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Con 'I': 'I don't like...'. 'not does' no es inglés estándar.",
+    "fullSentenceEn": "I don't like these pants. They are uncomfortable.",
+    "fullSentenceEs": "No me gustan estos pantalones. Son incómodos."
+  },
+  {
+    "id": "g133",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "The store ___ close at 8 p.m.",
+    "options": [
+      {
+        "id": "a",
+        "text": "will",
+        "translationEs": "(futuro) / cerrará"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "not does",
+        "translationEs": "(forma incorrecta)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Futuro: 'The store will close at 8 p.m.'.",
+    "fullSentenceEn": "The store will close at 8 p.m.",
+    "fullSentenceEs": "La tienda cerrará a las 8 p. m."
+  },
+  {
+    "id": "g134",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "Can you ___ me where the shoes are?",
+    "options": [
+      {
+        "id": "a",
+        "text": "tell",
+        "translationEs": "decir"
+      },
+      {
+        "id": "b",
+        "text": "tells",
+        "translationEs": "dice"
+      },
+      {
+        "id": "c",
+        "text": "telling",
+        "translationEs": "diciendo"
+      },
+      {
+        "id": "d",
+        "text": "told",
+        "translationEs": "dijo"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Después de 'can' va forma base: 'tell'.",
+    "fullSentenceEn": "Can you tell me where the shoes are?",
+    "fullSentenceEs": "¿Puedes decirme dónde están los zapatos?"
+  },
+  {
+    "id": "g135",
+    "level": "basic",
+    "type": "grammar",
+    "prompt": "She ___ buy the dress because it is on sale.",
+    "options": [
+      {
+        "id": "a",
+        "text": "will",
+        "translationEs": "(futuro) / comprará"
+      },
+      {
+        "id": "b",
+        "text": "does",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "c",
+        "text": "do",
+        "translationEs": "no se traduce (indica pregunta)"
+      },
+      {
+        "id": "d",
+        "text": "is",
+        "translationEs": "es/está"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Decisión/futuro: 'She will buy the dress...'.",
+    "fullSentenceEn": "She will buy the dress because it is on sale.",
+    "fullSentenceEs": "Ella comprará el vestido porque está en oferta."
+  },
+  {
+    "id": "r001",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What is Emma looking for?",
+    "context": "Emma goes to a clothing store on Saturday. She is looking for a blue jacket. The jacket costs $45, but today there is a 20% discount. She also buys a white T-shirt for $15. Emma pays at the cashier with a credit card.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A blue jacket",
+        "translationEs": "Una chaqueta azul"
+      },
+      {
+        "id": "b",
+        "text": "A red dress",
+        "translationEs": "Un vestido rojo"
+      },
+      {
+        "id": "c",
+        "text": "Black shoes",
+        "translationEs": "Zapatos negros"
+      },
+      {
+        "id": "d",
+        "text": "A green hat",
+        "translationEs": "Un sombrero verde"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'She is looking for a blue jacket'.",
+    "fullSentenceEn": "Emma is looking for a blue jacket.",
+    "fullSentenceEs": "Emma está buscando una chaqueta azul."
+  },
+  {
+    "id": "r002",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "How much does the jacket cost before the discount?",
+    "context": "Emma goes to a clothing store on Saturday. She is looking for a blue jacket. The jacket costs $45, but today there is a 20% discount. She also buys a white T-shirt for $15. Emma pays at the cashier with a credit card.",
+    "options": [
+      {
+        "id": "a",
+        "text": "$45",
+        "translationEs": "45 dólares"
+      },
+      {
+        "id": "b",
+        "text": "$15",
+        "translationEs": "15 dólares"
+      },
+      {
+        "id": "c",
+        "text": "$20",
+        "translationEs": "20 dólares"
+      },
+      {
+        "id": "d",
+        "text": "$60",
+        "translationEs": "60 dólares"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto indica: 'The jacket costs $45...'.",
+    "fullSentenceEn": "The jacket costs $45 before the discount.",
+    "fullSentenceEs": "La chaqueta cuesta 45 dólares antes del descuento."
+  },
+  {
+    "id": "r003",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What discount is there today?",
+    "context": "Emma goes to a clothing store on Saturday. She is looking for a blue jacket. The jacket costs $45, but today there is a 20% discount. She also buys a white T-shirt for $15. Emma pays at the cashier with a credit card.",
+    "options": [
+      {
+        "id": "a",
+        "text": "20%",
+        "translationEs": "20 por ciento"
+      },
+      {
+        "id": "b",
+        "text": "10%",
+        "translationEs": "10 por ciento"
+      },
+      {
+        "id": "c",
+        "text": "50%",
+        "translationEs": "50 por ciento"
+      },
+      {
+        "id": "d",
+        "text": "15%",
+        "translationEs": "15 por ciento"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'today there is a 20% discount'.",
+    "fullSentenceEn": "There is a 20% discount today.",
+    "fullSentenceEs": "Hoy hay un descuento del 20 por ciento."
+  },
+  {
+    "id": "r004",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What else does Emma buy?",
+    "context": "Emma goes to a clothing store on Saturday. She is looking for a blue jacket. The jacket costs $45, but today there is a 20% discount. She also buys a white T-shirt for $15. Emma pays at the cashier with a credit card.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A white T-shirt",
+        "translationEs": "Una camiseta blanca"
+      },
+      {
+        "id": "b",
+        "text": "Blue jeans",
+        "translationEs": "Jeans azules"
+      },
+      {
+        "id": "c",
+        "text": "A black jacket",
+        "translationEs": "Una chaqueta negra"
+      },
+      {
+        "id": "d",
+        "text": "Socks",
+        "translationEs": "Calcetines"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'She also buys a white T-shirt for $15'.",
+    "fullSentenceEn": "Emma also buys a white T-shirt.",
+    "fullSentenceEs": "Emma también compra una camiseta blanca."
+  },
+  {
+    "id": "r005",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "How does Emma pay?",
+    "context": "Emma goes to a clothing store on Saturday. She is looking for a blue jacket. The jacket costs $45, but today there is a 20% discount. She also buys a white T-shirt for $15. Emma pays at the cashier with a credit card.",
+    "options": [
+      {
+        "id": "a",
+        "text": "With a credit card",
+        "translationEs": "Con tarjeta de crédito"
+      },
+      {
+        "id": "b",
+        "text": "With cash",
+        "translationEs": "En efectivo"
+      },
+      {
+        "id": "c",
+        "text": "With a gift card",
+        "translationEs": "Con tarjeta de regalo"
+      },
+      {
+        "id": "d",
+        "text": "By phone",
+        "translationEs": "Por teléfono"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'Emma pays at the cashier with a credit card'.",
+    "fullSentenceEn": "Emma pays with a credit card.",
+    "fullSentenceEs": "Emma paga con tarjeta de crédito."
+  },
+  {
+    "id": "r006",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What does Carlos want to buy?",
+    "context": "Carlos goes shopping for shoes. He wears size 42, but the store only has size 41 and size 43. He tries on the size 43 shoes. They are a little big, but comfortable. The shoes cost $60. Carlos asks if there is a smaller size. The salesperson says a new delivery will arrive on Monday.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shoes",
+        "translationEs": "Zapatos"
+      },
+      {
+        "id": "b",
+        "text": "A jacket",
+        "translationEs": "Una chaqueta"
+      },
+      {
+        "id": "c",
+        "text": "A shirt",
+        "translationEs": "Una camisa"
+      },
+      {
+        "id": "d",
+        "text": "A hat",
+        "translationEs": "Un sombrero"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto inicia: 'Carlos goes shopping for shoes'.",
+    "fullSentenceEn": "Carlos wants to buy shoes.",
+    "fullSentenceEs": "Carlos quiere comprar zapatos."
+  },
+  {
+    "id": "r007",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What size does Carlos wear?",
+    "context": "Carlos goes shopping for shoes. He wears size 42, but the store only has size 41 and size 43. He tries on the size 43 shoes. They are a little big, but comfortable. The shoes cost $60. Carlos asks if there is a smaller size. The salesperson says a new delivery will arrive on Monday.",
+    "options": [
+      {
+        "id": "a",
+        "text": "42",
+        "translationEs": "42"
+      },
+      {
+        "id": "b",
+        "text": "41",
+        "translationEs": "41"
+      },
+      {
+        "id": "c",
+        "text": "43",
+        "translationEs": "43"
+      },
+      {
+        "id": "d",
+        "text": "40",
+        "translationEs": "40"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'He wears size 42...'.",
+    "fullSentenceEn": "Carlos wears size 42.",
+    "fullSentenceEs": "Carlos usa la talla 42."
+  },
+  {
+    "id": "r008",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "Which sizes does the store have?",
+    "context": "Carlos goes shopping for shoes. He wears size 42, but the store only has size 41 and size 43. He tries on the size 43 shoes. They are a little big, but comfortable. The shoes cost $60. Carlos asks if there is a smaller size. The salesperson says a new delivery will arrive on Monday.",
+    "options": [
+      {
+        "id": "a",
+        "text": "41 and 43",
+        "translationEs": "41 y 43"
+      },
+      {
+        "id": "b",
+        "text": "42 and 43",
+        "translationEs": "42 y 43"
+      },
+      {
+        "id": "c",
+        "text": "40 and 41",
+        "translationEs": "40 y 41"
+      },
+      {
+        "id": "d",
+        "text": "Only 42",
+        "translationEs": "Solo 42"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'the store only has size 41 and size 43'.",
+    "fullSentenceEn": "The store has sizes 41 and 43.",
+    "fullSentenceEs": "La tienda tiene las tallas 41 y 43."
+  },
+  {
+    "id": "r009",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "How are the size 43 shoes?",
+    "context": "Carlos goes shopping for shoes. He wears size 42, but the store only has size 41 and size 43. He tries on the size 43 shoes. They are a little big, but comfortable. The shoes cost $60. Carlos asks if there is a smaller size. The salesperson says a new delivery will arrive on Monday.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A little big but comfortable",
+        "translationEs": "Un poco grandes pero cómodos"
+      },
+      {
+        "id": "b",
+        "text": "Too small",
+        "translationEs": "Demasiado pequeños"
+      },
+      {
+        "id": "c",
+        "text": "Perfect and cheap",
+        "translationEs": "Perfectos y baratos"
+      },
+      {
+        "id": "d",
+        "text": "Uncomfortable",
+        "translationEs": "Incómodos"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'They are a little big, but comfortable'.",
+    "fullSentenceEn": "The size 43 shoes are a little big but comfortable.",
+    "fullSentenceEs": "Los zapatos de la talla 43 son un poco grandes pero cómodos."
+  },
+  {
+    "id": "r010",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "When will the new delivery arrive?",
+    "context": "Carlos goes shopping for shoes. He wears size 42, but the store only has size 41 and size 43. He tries on the size 43 shoes. They are a little big, but comfortable. The shoes cost $60. Carlos asks if there is a smaller size. The salesperson says a new delivery will arrive on Monday.",
+    "options": [
+      {
+        "id": "a",
+        "text": "On Monday",
+        "translationEs": "El lunes"
+      },
+      {
+        "id": "b",
+        "text": "On Saturday",
+        "translationEs": "El sábado"
+      },
+      {
+        "id": "c",
+        "text": "On Friday",
+        "translationEs": "El viernes"
+      },
+      {
+        "id": "d",
+        "text": "Tomorrow morning",
+        "translationEs": "Mañana en la mañana"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El vendedor dice: 'a new delivery will arrive on Monday'.",
+    "fullSentenceEn": "The new delivery will arrive on Monday.",
+    "fullSentenceEs": "La nueva entrega llegará el lunes."
+  },
+  {
+    "id": "r011",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "Where is Lisa?",
+    "context": "Lisa is at the supermarket. She buys milk for $3, bread for $2, and apples for $5. The total is $10. At the checkout, she realizes she forgot her wallet. She asks the cashier to hold her items. Lisa will come back in 20 minutes with her money.",
+    "options": [
+      {
+        "id": "a",
+        "text": "At the supermarket",
+        "translationEs": "En el supermercado"
+      },
+      {
+        "id": "b",
+        "text": "At a clothing store",
+        "translationEs": "En una tienda de ropa"
+      },
+      {
+        "id": "c",
+        "text": "At the bank",
+        "translationEs": "En el banco"
+      },
+      {
+        "id": "d",
+        "text": "At home",
+        "translationEs": "En casa"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'Lisa is at the supermarket'.",
+    "fullSentenceEn": "Lisa is at the supermarket.",
+    "fullSentenceEs": "Lisa está en el supermercado."
+  },
+  {
+    "id": "r012",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "How much do the apples cost?",
+    "context": "Lisa is at the supermarket. She buys milk for $3, bread for $2, and apples for $5. The total is $10. At the checkout, she realizes she forgot her wallet. She asks the cashier to hold her items. Lisa will come back in 20 minutes with her money.",
+    "options": [
+      {
+        "id": "a",
+        "text": "$5",
+        "translationEs": "5 dólares"
+      },
+      {
+        "id": "b",
+        "text": "$3",
+        "translationEs": "3 dólares"
+      },
+      {
+        "id": "c",
+        "text": "$2",
+        "translationEs": "2 dólares"
+      },
+      {
+        "id": "d",
+        "text": "$10",
+        "translationEs": "10 dólares"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'apples for $5'.",
+    "fullSentenceEn": "The apples cost $5.",
+    "fullSentenceEs": "Las manzanas cuestan 5 dólares."
+  },
+  {
+    "id": "r013",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What is the total?",
+    "context": "Lisa is at the supermarket. She buys milk for $3, bread for $2, and apples for $5. The total is $10. At the checkout, she realizes she forgot her wallet. She asks the cashier to hold her items. Lisa will come back in 20 minutes with her money.",
+    "options": [
+      {
+        "id": "a",
+        "text": "$10",
+        "translationEs": "10 dólares"
+      },
+      {
+        "id": "b",
+        "text": "$8",
+        "translationEs": "8 dólares"
+      },
+      {
+        "id": "c",
+        "text": "$12",
+        "translationEs": "12 dólares"
+      },
+      {
+        "id": "d",
+        "text": "$5",
+        "translationEs": "5 dólares"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'The total is $10'.",
+    "fullSentenceEn": "The total is $10.",
+    "fullSentenceEs": "El total es de 10 dólares."
+  },
+  {
+    "id": "r014",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What did Lisa forget?",
+    "context": "Lisa is at the supermarket. She buys milk for $3, bread for $2, and apples for $5. The total is $10. At the checkout, she realizes she forgot her wallet. She asks the cashier to hold her items. Lisa will come back in 20 minutes with her money.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Her wallet",
+        "translationEs": "Su billetera"
+      },
+      {
+        "id": "b",
+        "text": "Her phone",
+        "translationEs": "Su teléfono"
+      },
+      {
+        "id": "c",
+        "text": "Her keys",
+        "translationEs": "Sus llaves"
+      },
+      {
+        "id": "d",
+        "text": "Her bag",
+        "translationEs": "Su bolsa"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'she forgot her wallet'.",
+    "fullSentenceEn": "Lisa forgot her wallet.",
+    "fullSentenceEs": "A Lisa se le olvidó su billetera."
+  },
+  {
+    "id": "r015",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "When will Lisa come back?",
+    "context": "Lisa is at the supermarket. She buys milk for $3, bread for $2, and apples for $5. The total is $10. At the checkout, she realizes she forgot her wallet. She asks the cashier to hold her items. Lisa will come back in 20 minutes with her money.",
+    "options": [
+      {
+        "id": "a",
+        "text": "In 20 minutes",
+        "translationEs": "En 20 minutos"
+      },
+      {
+        "id": "b",
+        "text": "Tomorrow",
+        "translationEs": "Mañana"
+      },
+      {
+        "id": "c",
+        "text": "On Monday",
+        "translationEs": "El lunes"
+      },
+      {
+        "id": "d",
+        "text": "In 2 hours",
+        "translationEs": "En 2 horas"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'Lisa will come back in 20 minutes...'.",
+    "fullSentenceEn": "Lisa will come back in 20 minutes.",
+    "fullSentenceEs": "Lisa volverá en 20 minutos."
+  },
+  {
+    "id": "r016",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What does Tom buy?",
+    "context": "Tom buys a sweater for $35 at a department store. When he gets home, he sees a small hole in it. The next day, he goes back to the store with the sweater and the receipt. The salesperson apologizes and offers a refund or an exchange. Tom chooses an exchange and picks a new sweater in the same size.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A sweater",
+        "translationEs": "Un suéter"
+      },
+      {
+        "id": "b",
+        "text": "A jacket",
+        "translationEs": "Una chaqueta"
+      },
+      {
+        "id": "c",
+        "text": "Shoes",
+        "translationEs": "Zapatos"
+      },
+      {
+        "id": "d",
+        "text": "A T-shirt",
+        "translationEs": "Una camiseta"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'Tom buys a sweater for $35...'.",
+    "fullSentenceEn": "Tom buys a sweater.",
+    "fullSentenceEs": "Tom compra un suéter."
+  },
+  {
+    "id": "r017",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What is the problem with the sweater?",
+    "context": "Tom buys a sweater for $35 at a department store. When he gets home, he sees a small hole in it. The next day, he goes back to the store with the sweater and the receipt. The salesperson apologizes and offers a refund or an exchange. Tom chooses an exchange and picks a new sweater in the same size.",
+    "options": [
+      {
+        "id": "a",
+        "text": "It has a small hole",
+        "translationEs": "Tiene un hueco pequeño"
+      },
+      {
+        "id": "b",
+        "text": "It is the wrong color",
+        "translationEs": "Es el color equivocado"
+      },
+      {
+        "id": "c",
+        "text": "It is too expensive",
+        "translationEs": "Es muy caro"
+      },
+      {
+        "id": "d",
+        "text": "It is too small",
+        "translationEs": "Es muy pequeño"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'he sees a small hole in it'.",
+    "fullSentenceEn": "The sweater has a small hole.",
+    "fullSentenceEs": "El suéter tiene un hueco pequeño."
+  },
+  {
+    "id": "r018",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What does Tom take back to the store?",
+    "context": "Tom buys a sweater for $35 at a department store. When he gets home, he sees a small hole in it. The next day, he goes back to the store with the sweater and the receipt. The salesperson apologizes and offers a refund or an exchange. Tom chooses an exchange and picks a new sweater in the same size.",
+    "options": [
+      {
+        "id": "a",
+        "text": "The sweater and the receipt",
+        "translationEs": "El suéter y el recibo"
+      },
+      {
+        "id": "b",
+        "text": "Only the receipt",
+        "translationEs": "Solo el recibo"
+      },
+      {
+        "id": "c",
+        "text": "Only the sweater",
+        "translationEs": "Solo el suéter"
+      },
+      {
+        "id": "d",
+        "text": "His credit card",
+        "translationEs": "Su tarjeta de crédito"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'he goes back to the store with the sweater and the receipt'.",
+    "fullSentenceEn": "Tom takes back the sweater and the receipt.",
+    "fullSentenceEs": "Tom lleva de vuelta el suéter y el recibo."
+  },
+  {
+    "id": "r019",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What does the salesperson offer?",
+    "context": "Tom buys a sweater for $35 at a department store. When he gets home, he sees a small hole in it. The next day, he goes back to the store with the sweater and the receipt. The salesperson apologizes and offers a refund or an exchange. Tom chooses an exchange and picks a new sweater in the same size.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A refund or an exchange",
+        "translationEs": "Un reembolso o un cambio"
+      },
+      {
+        "id": "b",
+        "text": "A discount only",
+        "translationEs": "Solo un descuento"
+      },
+      {
+        "id": "c",
+        "text": "A free gift",
+        "translationEs": "Un regalo gratis"
+      },
+      {
+        "id": "d",
+        "text": "Nothing",
+        "translationEs": "Nada"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'offers a refund or an exchange'.",
+    "fullSentenceEn": "The salesperson offers a refund or an exchange.",
+    "fullSentenceEs": "El vendedor le ofrece un reembolso o un cambio."
+  },
+  {
+    "id": "r020",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What does Tom choose?",
+    "context": "Tom buys a sweater for $35 at a department store. When he gets home, he sees a small hole in it. The next day, he goes back to the store with the sweater and the receipt. The salesperson apologizes and offers a refund or an exchange. Tom chooses an exchange and picks a new sweater in the same size.",
+    "options": [
+      {
+        "id": "a",
+        "text": "An exchange",
+        "translationEs": "Un cambio"
+      },
+      {
+        "id": "b",
+        "text": "A refund",
+        "translationEs": "Un reembolso"
+      },
+      {
+        "id": "c",
+        "text": "A discount",
+        "translationEs": "Un descuento"
+      },
+      {
+        "id": "d",
+        "text": "Nothing",
+        "translationEs": "Nada"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'Tom chooses an exchange...'.",
+    "fullSentenceEn": "Tom chooses an exchange.",
+    "fullSentenceEs": "Tom elige un cambio."
+  },
+  {
+    "id": "r021",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "Where is Sara shopping?",
+    "context": "Sara is shopping at a mall. She sees a sign that says 'Buy one, get one 50% off' on jeans. One pair of jeans costs $40. Sara wants two pairs. She goes to the fitting room to try them on. Size medium fits her well. At the checkout, she pays $60 in total.",
+    "options": [
+      {
+        "id": "a",
+        "text": "At a mall",
+        "translationEs": "En un centro comercial"
+      },
+      {
+        "id": "b",
+        "text": "At a supermarket",
+        "translationEs": "En un supermercado"
+      },
+      {
+        "id": "c",
+        "text": "Online",
+        "translationEs": "En línea"
+      },
+      {
+        "id": "d",
+        "text": "At a market",
+        "translationEs": "En un mercado"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'Sara is shopping at a mall'.",
+    "fullSentenceEn": "Sara is shopping at a mall.",
+    "fullSentenceEs": "Sara está de compras en un centro comercial."
+  },
+  {
+    "id": "r022",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What is the offer on jeans?",
+    "context": "Sara is shopping at a mall. She sees a sign that says 'Buy one, get one 50% off' on jeans. One pair of jeans costs $40. Sara wants two pairs. She goes to the fitting room to try them on. Size medium fits her well. At the checkout, she pays $60 in total.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Buy one, get one 50% off",
+        "translationEs": "Compra uno y lleva el segundo a 50% de descuento"
+      },
+      {
+        "id": "b",
+        "text": "Buy two, get one free",
+        "translationEs": "Compra dos y lleva uno gratis"
+      },
+      {
+        "id": "c",
+        "text": "30% off everything",
+        "translationEs": "30% de descuento en todo"
+      },
+      {
+        "id": "d",
+        "text": "Free delivery",
+        "translationEs": "Envío gratis"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El letrero dice: 'Buy one, get one 50% off'.",
+    "fullSentenceEn": "The offer is buy one, get one 50% off.",
+    "fullSentenceEs": "La oferta es compra uno y lleva el segundo con un 50 % de descuento."
+  },
+  {
+    "id": "r023",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "How much does one pair of jeans cost?",
+    "context": "Sara is shopping at a mall. She sees a sign that says 'Buy one, get one 50% off' on jeans. One pair of jeans costs $40. Sara wants two pairs. She goes to the fitting room to try them on. Size medium fits her well. At the checkout, she pays $60 in total.",
+    "options": [
+      {
+        "id": "a",
+        "text": "$40",
+        "translationEs": "40 dólares"
+      },
+      {
+        "id": "b",
+        "text": "$60",
+        "translationEs": "60 dólares"
+      },
+      {
+        "id": "c",
+        "text": "$50",
+        "translationEs": "50 dólares"
+      },
+      {
+        "id": "d",
+        "text": "$20",
+        "translationEs": "20 dólares"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'One pair of jeans costs $40'.",
+    "fullSentenceEn": "One pair of jeans costs $40.",
+    "fullSentenceEs": "Un par de jeans cuesta 40 dólares."
+  },
+  {
+    "id": "r024",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What size fits Sara well?",
+    "context": "Sara is shopping at a mall. She sees a sign that says 'Buy one, get one 50% off' on jeans. One pair of jeans costs $40. Sara wants two pairs. She goes to the fitting room to try them on. Size medium fits her well. At the checkout, she pays $60 in total.",
+    "options": [
+      {
+        "id": "a",
+        "text": "Medium",
+        "translationEs": "Mediana"
+      },
+      {
+        "id": "b",
+        "text": "Small",
+        "translationEs": "Pequeña"
+      },
+      {
+        "id": "c",
+        "text": "Large",
+        "translationEs": "Grande"
+      },
+      {
+        "id": "d",
+        "text": "Extra large",
+        "translationEs": "Extra grande"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'Size medium fits her well'.",
+    "fullSentenceEn": "Size medium fits Sara well.",
+    "fullSentenceEs": "La talla mediana le queda bien a Sara."
+  },
+  {
+    "id": "r025",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "How much does Sara pay in total?",
+    "context": "Sara is shopping at a mall. She sees a sign that says 'Buy one, get one 50% off' on jeans. One pair of jeans costs $40. Sara wants two pairs. She goes to the fitting room to try them on. Size medium fits her well. At the checkout, she pays $60 in total.",
+    "options": [
+      {
+        "id": "a",
+        "text": "$60",
+        "translationEs": "60 dólares"
+      },
+      {
+        "id": "b",
+        "text": "$80",
+        "translationEs": "80 dólares"
+      },
+      {
+        "id": "c",
+        "text": "$40",
+        "translationEs": "40 dólares"
+      },
+      {
+        "id": "d",
+        "text": "$100",
+        "translationEs": "100 dólares"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "Paga $60 en total (40 + 20 por la oferta). El texto lo confirma: 'she pays $60 in total'.",
+    "fullSentenceEn": "Sara pays $60 in total.",
+    "fullSentenceEs": "Sara paga 60 dólares en total."
+  },
+  {
+    "id": "r026",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "Who is Daniel buying a gift for?",
+    "context": "Daniel is buying a birthday gift for his sister. He goes to a gift shop and looks at a scarf for $25 and a perfume for $55. He thinks the perfume is too expensive. He buys the scarf and asks for a gift bag. The cashier gives him a free gift bag and a receipt.",
+    "options": [
+      {
+        "id": "a",
+        "text": "His sister",
+        "translationEs": "Su hermana"
+      },
+      {
+        "id": "b",
+        "text": "His mother",
+        "translationEs": "Su madre"
+      },
+      {
+        "id": "c",
+        "text": "His friend",
+        "translationEs": "Su amigo"
+      },
+      {
+        "id": "d",
+        "text": "His brother",
+        "translationEs": "Su hermano"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'buying a birthday gift for his sister'.",
+    "fullSentenceEn": "Daniel is buying a gift for his sister.",
+    "fullSentenceEs": "Daniel está comprando un regalo para su hermana."
+  },
+  {
+    "id": "r027",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "How much does the scarf cost?",
+    "context": "Daniel is buying a birthday gift for his sister. He goes to a gift shop and looks at a scarf for $25 and a perfume for $55. He thinks the perfume is too expensive. He buys the scarf and asks for a gift bag. The cashier gives him a free gift bag and a receipt.",
+    "options": [
+      {
+        "id": "a",
+        "text": "$25",
+        "translationEs": "25 dólares"
+      },
+      {
+        "id": "b",
+        "text": "$55",
+        "translationEs": "55 dólares"
+      },
+      {
+        "id": "c",
+        "text": "$35",
+        "translationEs": "35 dólares"
+      },
+      {
+        "id": "d",
+        "text": "$20",
+        "translationEs": "20 dólares"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'a scarf for $25'.",
+    "fullSentenceEn": "The scarf costs $25.",
+    "fullSentenceEs": "La bufanda cuesta 25 dólares."
+  },
+  {
+    "id": "r028",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "Why doesn't Daniel buy the perfume?",
+    "context": "Daniel is buying a birthday gift for his sister. He goes to a gift shop and looks at a scarf for $25 and a perfume for $55. He thinks the perfume is too expensive. He buys the scarf and asks for a gift bag. The cashier gives him a free gift bag and a receipt.",
+    "options": [
+      {
+        "id": "a",
+        "text": "It is too expensive",
+        "translationEs": "Es demasiado caro"
+      },
+      {
+        "id": "b",
+        "text": "It is too small",
+        "translationEs": "Es muy pequeño"
+      },
+      {
+        "id": "c",
+        "text": "He doesn't like the smell",
+        "translationEs": "No le gusta el olor"
+      },
+      {
+        "id": "d",
+        "text": "It is sold out",
+        "translationEs": "Está agotado"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'He thinks the perfume is too expensive'.",
+    "fullSentenceEn": "Daniel doesn't buy the perfume because it is too expensive.",
+    "fullSentenceEs": "Daniel no compra el perfume porque es demasiado caro."
+  },
+  {
+    "id": "r029",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What does Daniel ask for?",
+    "context": "Daniel is buying a birthday gift for his sister. He goes to a gift shop and looks at a scarf for $25 and a perfume for $55. He thinks the perfume is too expensive. He buys the scarf and asks for a gift bag. The cashier gives him a free gift bag and a receipt.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A gift bag",
+        "translationEs": "Una bolsa de regalo"
+      },
+      {
+        "id": "b",
+        "text": "A discount",
+        "translationEs": "Un descuento"
+      },
+      {
+        "id": "c",
+        "text": "A bigger scarf",
+        "translationEs": "Una bufanda más grande"
+      },
+      {
+        "id": "d",
+        "text": "A credit card",
+        "translationEs": "Una tarjeta de crédito"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'asks for a gift bag'.",
+    "fullSentenceEn": "Daniel asks for a gift bag.",
+    "fullSentenceEs": "Daniel pide una bolsa de regalo."
+  },
+  {
+    "id": "r030",
+    "level": "basic",
+    "type": "reading",
+    "prompt": "What does the cashier give Daniel?",
+    "context": "Daniel is buying a birthday gift for his sister. He goes to a gift shop and looks at a scarf for $25 and a perfume for $55. He thinks the perfume is too expensive. He buys the scarf and asks for a gift bag. The cashier gives him a free gift bag and a receipt.",
+    "options": [
+      {
+        "id": "a",
+        "text": "A free gift bag and a receipt",
+        "translationEs": "Una bolsa de regalo gratis y un recibo"
+      },
+      {
+        "id": "b",
+        "text": "Only a receipt",
+        "translationEs": "Solo un recibo"
+      },
+      {
+        "id": "c",
+        "text": "A discount coupon",
+        "translationEs": "Un cupón de descuento"
+      },
+      {
+        "id": "d",
+        "text": "A new scarf",
+        "translationEs": "Una bufanda nueva"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEs": "El texto dice: 'The cashier gives him a free gift bag and a receipt'.",
+    "fullSentenceEn": "The cashier gives Daniel a free gift bag and a receipt.",
+    "fullSentenceEs": "El cajero le da a Daniel una bolsa de regalo gratis y un recibo."
+  }
+]
